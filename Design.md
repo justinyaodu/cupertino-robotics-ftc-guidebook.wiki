@@ -1,1 +1,1 @@
-The design process. Hardware and software-specific topics are covered in their respective sections.
+_The design process. Hardware and software-specific topics are covered in their respective sections._
