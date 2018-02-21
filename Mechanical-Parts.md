@@ -8,6 +8,7 @@ _The various off-the-shelf non-electronic components that make up our robots._
 * [[Screws|Screws]]
 * [[Tape|Tape]]
 * [[Zip Ties|Zip Ties]]
+* [[Hot Glue|Hot Glue]]
 
 ## Hex Shafts
 * [[Hex Shafts|Hex Shafts]]
