@@ -1,1 +1,1 @@
-_Guidelines and tips for effective leadership in a team environment.
+_Guidelines and tips for effective leadership in a team environment._
