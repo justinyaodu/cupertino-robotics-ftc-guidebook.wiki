@@ -4,11 +4,18 @@ _The various reusable off-the-shelf non-electronic components that make up our r
 * [[Battery Clips|Battery Clips]]
 * [[Motor Mounts|Motor Mounts]]
 
-## Hex Shafts and Related
+## Hex Shafts
 * [[Hex Shafts|Hex Shafts]]
-* [[Traction Wheels|Traction Wheels]]
+* [[Hex Bearing|Hex Bearing]]
+
+## Transmitting Rotational Motion
 * [[Gears|Gears]]
 * [[Sprockets and Chain|Sprockets and Chain]]
+
+## Using Rotational Motion
+* [[Traction Wheels|Traction Wheels]]
 * [[Hex Hub|Hex Hub]]
 * [[Hex Pillow Block|Hex Pillow Block]]
-* [[Hex Bearing|Hex Bearing]]
+
+## Linear Motion
+* [[Linear Slide|Linear Slide]]
