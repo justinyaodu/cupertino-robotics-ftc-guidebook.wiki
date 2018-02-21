@@ -1,4 +1,4 @@
-Covers robot hardware design and construction.
+_Robot hardware design and construction._
 
 * [[Hardware Introduction|Hardware Introduction]]
 * [[Basic Hardware Skills|Basic Hardware Skills]]
