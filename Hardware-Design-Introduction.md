@@ -1,0 +1,1 @@
+_Hardware-specific design information._
