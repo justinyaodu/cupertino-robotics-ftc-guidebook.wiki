@@ -1,1 +1,1 @@
-Competition.
+_Competition preparation and what to expect._
