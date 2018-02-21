@@ -1,2 +1,0 @@
-# Cupertino Robotics Wiki
-aoeu
