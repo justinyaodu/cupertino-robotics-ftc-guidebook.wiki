@@ -1,3 +1,1 @@
-# Team
-
-Team.
+Everything a team leader needs to know to run a FTC team.
