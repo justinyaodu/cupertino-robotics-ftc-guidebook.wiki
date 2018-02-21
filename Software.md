@@ -2,7 +2,9 @@ _FTC-specific software topics. Does not cover Java basics._
 
 ## Preparing for Software Development
 * [[Software Introduction|Software Introduction]]
-* [[Software Development Setup|Software Development Setup]]
+* [[Android Studio|Android Studio]]
+* [[FTC SDK|FTC SDK]]
+* [[GitHub|GitHub]]
 
 ## Software Development and Testing
 
