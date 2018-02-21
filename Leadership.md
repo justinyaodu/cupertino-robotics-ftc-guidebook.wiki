@@ -1,1 +1,1 @@
-How to effectively take on a leadership role in your team.
+_Guidelines and tips for effective leadership in a team environment.
