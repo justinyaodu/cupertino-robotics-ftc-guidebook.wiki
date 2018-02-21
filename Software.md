@@ -23,7 +23,7 @@ _FTC-specific software topics. Does not cover Java basics._
 
 ### Advanced Software Skills
 * [[Interpolation|Interpolation]]
-* [[Tips and Tricks|Tips and Tricks]]
+* [[Software Tips and Tricks|Software Tips and Tricks]]
 
 ## Robot and Driver Station Configuration
 * [[Robot Configuration|Hardware Configuration]]
