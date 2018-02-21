@@ -1,6 +1,16 @@
 _Robot hardware design and construction._
 
+## Understanding the Robot
 * [[Hardware Introduction|Hardware Introduction]]
+* [[Raw Materials|Raw Materials]]
+* [[Mechanical Parts|Mechanical Parts]]
+* [[Electronics|Electronics]]
+
+## Designing the Robot
+* [[Hardware Design Introduction|Hardware Design Introduction]]
+* [[CAD|CAD]]
+
+## Building the Robot
 * [[Basic Hardware Skills|Basic Hardware Skills]]
 * [[Advanced Hardware Skills|Advanced Hardware Skills]]
-* [[CAD|CAD]]
+* [[Hardware Techniques|Hardware Techniques]]
