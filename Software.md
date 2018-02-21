@@ -5,8 +5,22 @@ _FTC-specific software topics. Does not cover Java basics._
 * [[Software Development Setup|Software Development Setup]]
 
 ## Software Development and Testing
-* [[Software Development Introduction|Software Development Introduction]]
-* [[Advanced Software Techniques|Advanced Software Techniques]]
+
+### Getting Started
+* [[Project Structure|Project Structure]]
+* [[Sample Code|Sample Code]]
+* [[Using OpModes|Using OpModes]]
+
+### Basic Software Skills
+* [[Initializing Hardware|Initializing Hardware]]
+* [[Motor and Servo Control|Motor and Servo Control]]
+* [[Sensor Control|Sensor Control]]
+* [[Telemetry|Telemetry]]
+* [[Deploying and Testing|Deploying and Testing]]
+
+### Advanced Software Skills
+* [[Interpolation|Interpolation]]
+* [[Tips and Tricks|Tips and Tricks]]
 
 ## Robot and Driver Station Configuration
 * [[Robot Configuration|Hardware Configuration]]
