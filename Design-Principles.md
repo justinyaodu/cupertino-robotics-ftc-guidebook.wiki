@@ -6,7 +6,7 @@ __The importance of this principle cannot be understated.__ The simpler your des
 
 ## The design process is non-linear and cyclic.
 
-While the design process is defined in a set of steps, the steps are only there to serve as a reminder of the various tasks that should be completed. Going back to previous steps frequently to ensure that your design is the best one possible will keep things running smoothly.
+While the design process is defined in a set of steps, the steps are only there to serve as a reminder of the various tasks that should be completed; if you come up with a great idea while formalizing the design, you can and should consider it further before finalizing.
 
 Remember to go back to completed designs and think about what could be done better. There will always be room for improvement; don't just call it done and leave it be. (Perhaps the exception to this rule is leaving two or so weeks before competition for drive training and just making sure everything still works.)
 
