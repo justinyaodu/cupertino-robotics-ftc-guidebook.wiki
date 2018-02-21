@@ -1,4 +1,4 @@
-Robot design and construction.
+_Robot design and construction._
 
 * [[Design|Design]]
 * [[Hardware|Hardware]]
