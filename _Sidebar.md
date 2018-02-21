@@ -1,4 +1,4 @@
-[[Home|Cupertino Robotics FTC Guidebook]]
+[[Home|Home]]
 
 [[General Advice|General Advice]]
 
