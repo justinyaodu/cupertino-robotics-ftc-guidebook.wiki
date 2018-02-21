@@ -8,6 +8,8 @@ _Robot hardware design and construction._
 
 ## Designing the Robot
 * [[Hardware Design Introduction|Hardware Design Introduction]]
+* [[Chassis Design|Chassis Design]]
+* [[Mechanism Design|Mechanism Design]]
 * [[CAD|CAD]]
 
 ## Building the Robot
