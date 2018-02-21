@@ -1,3 +1,3 @@
-Introduction to hardware basics.
+_Introduction to hardware basics._
 
 * [[Safety|Safety]]
