@@ -1,6 +1,9 @@
 [[Home|Home]]
 
+[[General Advice|General Advice]]
+
 [[Robot|Robot]]
+* [[Design|Design]]
 * [[Hardware|Hardware]]
 * [[Software|Software]]
 
