@@ -3,7 +3,7 @@ _The various electronic components of our FTC robots._
 ## The Essentials
 * [[Robot Battery|Robot Battery]]
 * [[Power Switch|Power Switch]]
-* [[Robot Controller Phone|Robot Controller Phone]]
+* [[Robot Controller|Robot Controller]]
 * [[REV Robotics Expansion Hub|REV Robotics Expansion Hub]]
 
 ## Motion
