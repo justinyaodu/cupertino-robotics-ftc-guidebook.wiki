@@ -1,3 +1,1 @@
-# Leadership
-
-Leadership.
+How to effectively take on a leadership role in your team.
