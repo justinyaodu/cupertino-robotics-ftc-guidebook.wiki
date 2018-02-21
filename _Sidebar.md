@@ -6,6 +6,7 @@
 * [[Design|Design]]
 * [[Hardware|Hardware]]
 * [[Software|Software]]
+* [[Troubleshooting|Troubleshooting]]
 
 [[Team|Team]]
 * [[Competition|Competition]]
