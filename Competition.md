@@ -12,8 +12,8 @@ _Competition preparation, drive training, and what to expect at competition._
 
 ## Judges Presentation
 * [[Judges Presentation Introduction|Judges Presentation Introduction]]
-* [[Preparing for Judges Presentation|Preparing for Judges Presentation]]
-* [[Practicing for Judges Presentation|Practicing for Judges Presentation]]
+* [[Preparing Judges Presentation|Preparing Judges Presentation]]
+* [[Practicing Judges Presentation|Practicing Judges Presentation]]
 * [[Judges Presentation Tips|Judges Presentation Tips]]
 
 ## What to Expect
