@@ -1,8 +1,13 @@
-_The various reusable off-the-shelf non-electronic components that make up our robots._
+_The various off-the-shelf non-electronic components that make up our robots._
 
 ## Mounting
 * [[Battery Clips|Battery Clips]]
 * [[Motor Mounts|Motor Mounts]]
+
+## Fastening
+* [[Screws|Screws]]
+* [[Tape|Tape]]
+* [[Zip Ties|Zip Ties]]
 
 ## Hex Shafts
 * [[Hex Shafts|Hex Shafts]]
