@@ -9,7 +9,8 @@ _FTC-specific software topics. Does not cover Java basics._
 ### Getting Started
 * [[Project Structure|Project Structure]]
 * [[Sample Code|Sample Code]]
-* [[Using OpModes|Using OpModes]]
+* [[OpModes|OpModes]]
+* [[FTC SDK Documentation|FTC SDK Documentation]]
 
 ### Basic Software Skills
 * [[Initializing Hardware|Initializing Hardware]]
