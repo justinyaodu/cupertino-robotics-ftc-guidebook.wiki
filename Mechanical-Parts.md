@@ -3,6 +3,7 @@ _The various off-the-shelf non-electronic components that make up our robots._
 ## Mounting
 * [[Battery Clips|Battery Clips]]
 * [[Motor Mounts|Motor Mounts]]
+* [[Hex Standoff|Hex Standoff]]
 
 ## Fastening
 * [[Screws|Screws]]
