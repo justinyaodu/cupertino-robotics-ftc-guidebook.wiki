@@ -4,7 +4,7 @@ _FTC-specific software topics. Does not cover Java basics._
 * [[Software Introduction|Software Introduction]]
 * [[Software Development Setup|Software Development Setup]]
 
-## Software Development
+## Software Development and Testing
 * [[Software Development Introduction|Software Development Introduction]]
 * [[Advanced Software Techniques|Advanced Software Techniques]]
 
