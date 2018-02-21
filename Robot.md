@@ -1,7 +1,5 @@
 Robot design and construction.
 
-[[Design|Design]]
-
-[[Hardware|Hardware]]
-
-[[Software|Software]]
+* [[Design|Design]]
+* [[Hardware|Hardware]]
+* [[Software|Software]]
