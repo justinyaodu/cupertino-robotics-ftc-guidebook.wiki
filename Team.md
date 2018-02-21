@@ -1,4 +1,4 @@
-_Everything a team leader needs to know to run a FTC team._
+_Everything that needs to be worked on, in addition to the robot, for a successful team._
 
 * [[Competition|Competition]]
 * [[Engineering Notebook|Engineering Notebook]]
