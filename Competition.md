@@ -1,3 +1,1 @@
-# Competition
-
 Competition.
