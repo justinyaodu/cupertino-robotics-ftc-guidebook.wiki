@@ -2,6 +2,8 @@
 
 [[General Advice|General Advice]]
 
+[[Working with the Wiki|Working with the Wiki]]
+
 [[Robot|Robot]]
 * [[Design|Design]]
 * [[Hardware|Hardware]]
