@@ -1,4 +1,4 @@
-Everything a team leader needs to know to run a FTC team.
+_Everything a team leader needs to know to run a FTC team._
 
 * [[Competition|Competition]]
 * [[Engineering Notebook|Engineering Notebook]]
