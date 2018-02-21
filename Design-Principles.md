@@ -8,7 +8,7 @@ __The importance of this principle cannot be understated.__ The simpler your des
 
 While the design process is defined in a set of steps, the steps are only there to serve as a reminder of the various tasks that should be completed. For example, if you come up with a great idea while formalizing the design, you can and should consider it further before finalizing.
 
-Remember to go back to completed designs and think about what could be done better. There will always be room for improvement; don't just call it done and leave it be. (Perhaps the exception to this rule is leaving two or so weeks before competition for drive training and just making sure everything still works.)
+Remember to go back to completed designs and think about what could be improved, repeating the design process again and again. (Perhaps the exception to this rule is leaving two or so weeks before competition for drive training and just making sure everything still works.)
 
 ## Neglect the design process at your own risk.
 
