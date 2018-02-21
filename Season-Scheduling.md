@@ -1,1 +1,1 @@
-Developing and following a reasonable season schedule.
+_Developing and following a reasonable season schedule to make sure everything happens on time._
