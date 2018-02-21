@@ -1,6 +1,6 @@
-# Robot
+Robot design and construction.
 
-Robot construction and development.
+[[Design|Design]]
 
 [[Hardware|Hardware]]
 
