@@ -1,1 +1,1 @@
-_A reference for understanding, creating, and editing wiki pages._
+**A reference for understanding, creating, and editing wiki pages.**
