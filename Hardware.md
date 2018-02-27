@@ -13,6 +13,7 @@ _Robot hardware design and construction._
 * [[CAD|CAD]]
 
 ## Building the Robot
+* [[Tools|Tools]]
 * [[Basic Hardware Skills|Basic Hardware Skills]]
 * [[Advanced Hardware Skills|Advanced Hardware Skills]]
 * [[Hardware Techniques|Hardware Techniques]]
