@@ -40,6 +40,32 @@ _Italic_
 
 **Bold**
 
+## Lists
+
+### Bulleted Lists
+
+```
+* A point
+* Another point
+* Yet another point
+```
+
+* A point
+* Another point
+* Yet another point
+
+### Numbered Lists
+
+```
+1. FIRST
+2. Second
+3. Third
+```
+
+1. FIRST
+2. Second
+3. Third
+
 ## Links
 
 ### To other wiki pages
