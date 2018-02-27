@@ -1,8 +1,5 @@
 _The various tools used for robot construction._
 
-## Measuring Tools
-* [[Measuring Tape|Measuring Tape]]
-
 ## Basic Tools
 * [[Clamp|Clamp]]
 * [[File|File]]
@@ -10,6 +7,9 @@ _The various tools used for robot construction._
 * [[Scissors|Scissors]]
 * [[Screwdriver|Screwdriver]]
 * [[Wire Cutters|Wire Cutters]]
+
+## Measuring Tools
+* [[Measuring Tape|Measuring Tape]]
 
 ## Power Tools
 * [[Hand Drill|Hand Drill]]
