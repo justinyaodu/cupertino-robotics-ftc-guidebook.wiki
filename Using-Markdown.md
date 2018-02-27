@@ -56,10 +56,30 @@ The advantage of using a wiki link is that it will appear red for nonexistent pa
 
 ### On the Internet
 
+For external links, be sure to include the full link text.
+
 ```
 [Link Text](URL)
 
-[The FIRST website](firstinspires.org)
+[The FIRST website](https://www.firstinspires.org)
 ```
 
-[The FIRST website](firstinspires.org)
+[The FIRST website](https://www.firstinspires.org)
+
+## Adding Images
+
+If adding images to articles, please add the images to the repository [here](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/tree/master/images) in the appropriate folder and link to the file on GitHub.
+
+```
+![Alt Text](URL)
+
+_Image caption_
+
+![Aluminum channels](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/hardware/materials/aluminum/aluminum_channels.jpg)
+
+_A variety of aluminum channels._
+```
+
+![Aluminum channels](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/hardware/materials/aluminum/aluminum_channels.jpg)
+
+_A variety of aluminum channels._
