@@ -7,10 +7,14 @@ GitHub uses Markdown for wiki pages, which supports basic text formatting operat
 Use two newlines (have a blank line in between two blocks of text) to separate paragraphs.
 
 ```
-paragraph a
+A paragraph.
 
-paragraph b
+Another paragraph.
 ```
+
+A paragraph.
+
+Another paragraph.
 
 ## Headers
 
