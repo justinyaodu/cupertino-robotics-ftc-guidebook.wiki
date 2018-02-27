@@ -12,7 +12,7 @@ Aluminum is mostly used for the structural components of our robots because of i
 
 Aluminum U and L channels are used for almost all the structural and load-bearing parts of the robot. Their names reflect their shapes: U-channels have a cross section shaped like a U, L-channels are shaped like an L. It is highly recommended to use 1/8-inch thick channels because the 1/16-inch channels have a tendency to bend slightly over time if bearing a significant load.
 
-![Aluminum channels](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/hardware/materials/aluminum_channels.jpg)
+![Aluminum channels](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/hardware/materials/aluminum/aluminum_channels.jpg)
 
 _A variety of aluminum channels._
 
