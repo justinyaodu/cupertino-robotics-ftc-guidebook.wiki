@@ -4,7 +4,7 @@ Aluminum is mostly used for the structural components of our robots because of i
 
 ## Can I...
 * Tap it? __Yes.__ (if it's 1/8-inch or thicker, 1/16-inch doesn't really tap at all)
-* Bend it? __No.__ (Try [[Polyethylene|Polyethylene]] or [[Polycarbonate|Polycarbonate]] for parts that need to bend.)
+* Bend it? __No.__ (Try [[Polyethylene|Polyethylene]] or [[Polycarbonate|Polycarbonate]] for parts that need to be bent into their final shapes.)
 
 ## Common Forms
 
