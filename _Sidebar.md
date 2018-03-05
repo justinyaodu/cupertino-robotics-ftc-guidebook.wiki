@@ -8,7 +8,7 @@
 * [[Design|Design]]
 * [[Hardware|Hardware]]
 * [[Software|Software]]
-* [[CAD|CAD]]
+* [[CAD|Design]]
 * [[Troubleshooting|Troubleshooting]]
 
 [[Team|Team]]
