@@ -6,5 +6,5 @@ SolidWorks contains many features; the official tutorial for how to use them can
 
 This is probably the function that will be used the most. An assembly is a project that allows you to combine already made parts into one large assembly of those parts through SolidWorks mates. When you start an assembly, you begin by adding parts into the “workspace” by clicking “Insert Components.”
 
-![SolidWorks: Insert components](cupertino-robotics-ftc-guidebook/images/cad/using-solidworks/Using-SW-1.png)
+![SolidWorks: Insert components](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/images/cad/using-solidworks/Using-SW-1.png)
 
