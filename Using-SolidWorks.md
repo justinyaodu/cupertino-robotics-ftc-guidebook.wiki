@@ -4,3 +4,5 @@ SolidWorks contains many features; the official tutorial for how to use them can
 
 ## Using Given Parts in Assemblies
 
+This is probably the function that will be used the most. An assembly is a project that allows you to combine already made parts into one large assembly of those parts through SolidWorks mates. When you start an assembly, you begin by adding parts into the “workspace” by clicking “Insert Components.”
+
