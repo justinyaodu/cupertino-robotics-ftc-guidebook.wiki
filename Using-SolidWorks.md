@@ -1,0 +1,1 @@
+_Describes how to build and manipulate CAD parts in SolidWorks_
