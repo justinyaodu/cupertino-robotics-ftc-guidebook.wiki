@@ -14,6 +14,17 @@ From there you browse for the part you want, and hit open. That adds the part.
 
 Here are the mates you can use when assembling parts:
 
-#### Standard Mates
+* Standard Mates
+   * Coincident: makes two faces come together
+   * Parallel: makes two faces/edges parallel
+   * Perpendicular: makes two faces/edges perpendicular
+   * Tangent: makes a round face/edge and a flat face/edge tangent to each other
+   * Concentric: makes two circular faces/edges have the same center
 
-* Coincident: makes two faces come together
+* Advanced Mates
+   * Width: moves an object to the middle of the selected faces (position can be specified)
+
+* Mechanical Mates
+   * Gear: mates gears and allows them to move together as if they were in real life
+
+![SolidWorks: Gears](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/cad/using-solidworks/Using-SW-5.png)
