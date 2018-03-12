@@ -11,3 +11,9 @@ This is probably the function that will be used the most. An assembly is a proje
 From there you browse for the part you want, and hit open. That adds the part.
 
 ![SolidWorks: Insert components](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/cad/using-solidworks/Using-SW-4.png)
+
+Here are the mates you can use when assembling parts:
+
+#### Standard Mates
+
+* Coincident: makes two faces come together
