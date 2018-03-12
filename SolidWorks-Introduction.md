@@ -1,2 +1,2 @@
-<h1 align="center"> What is SolidWorks? </h1>
+<h2 align="center"> What is SolidWorks? </h2>
 
