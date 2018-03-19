@@ -27,4 +27,17 @@ Here are the mates you can use when assembling parts:
 * Mechanical Mates
    * Gear: mates gears and allows them to move together as if they were in real life
 
-![SolidWorks: Gears](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/cad/using-solidworks/Using-SW-5.png)
+` ` ` ` ` ` ` ` ` ` ` ` `![SolidWorks: Gears](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/cad/using-solidworks/Using-SW-5.png)
+
+## Creating Custom Parts
+
+This is the function that allows you to make custom new parts. If there is a part that isn’t in the REV Robotics repository, then we will use this. Below are the functions used for creating a new part:
+
+* Sketch: draws a 2D view of a piece
+   * Offset on Surface: makes a 2D proportionally shrunken outline of the selected figure
+   * Mirror Entities: reflects sketch over selected line
+   * Smart Dimension: dimensions a selected sketch
+* Features
+   * Extrude Boss Base: stretches a sketch out to make it 3D
+   * Extruded Cut: makes holes in the shape of the sketch
+   * Swept Cut: cuts lines in shape of sketch
