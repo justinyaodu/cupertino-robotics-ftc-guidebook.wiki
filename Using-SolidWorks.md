@@ -45,6 +45,6 @@ This is the function that allows you to make custom new parts. If there is a par
    * Hole Wizard: makes holes for specific purposes such as screwing and tapping
    * Draft: makes the sides of 3D objects slant inward from the bottom by X degrees
    * Fillet: rounds out selected face/edge
-   * Instant 3D: it moves the 3D object/shape around but doesn’t moves the holes/features on it
+   * Instant 3D: moves the 3D object/shape around but doesn’t move the holes/features on it
    * Shell: cuts out the center of the 3D object until it is a certain thickness
    * Color: Select certain part, edit appearance.
