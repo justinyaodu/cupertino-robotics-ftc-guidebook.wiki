@@ -37,7 +37,14 @@ This is the function that allows you to make custom new parts. If there is a par
    * Offset on Surface: makes a 2D proportionally shrunken outline of the selected figure
    * Mirror Entities: reflects sketch over selected line
    * Smart Dimension: dimensions a selected sketch
+
 * Features
    * Extrude Boss Base: stretches a sketch out to make it 3D
-   * Extruded Cut: makes holes in the shape of the sketch
-   * Swept Cut: cuts lines in shape of sketch
+   * Extruded Cut: makes holes in the shape of the sketch (works better than a reverse extrusion)
+   * Swept Cut: cuts lines in the shape of a sketch
+   * Hole Wizard: makes holes for specific purposes such as screwing and tapping
+   * Draft: makes the sides of 3D objects slant inward from the bottom by X degrees
+   * Fillet: rounds out selected face/edge
+   * Instant 3D: it moves the 3D object/shape around but doesn’t moves the holes/features on it
+   * Shell: cuts out the center of the 3D object until it is a certain thickness
+   * Color: Select certain part, edit appearance.
