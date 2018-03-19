@@ -27,7 +27,7 @@ Here are the mates you can use when assembling parts:
 * Mechanical Mates
    * Gear: mates gears and allows them to move together as if they were in real life
 
-` ` ` ` ` ` ` ` ` ` ` ` `![SolidWorks: Gears](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/cad/using-solidworks/Using-SW-5.png)
+` ` ` ` ` ` ` ` ` ` ` ` ![SolidWorks: Gears](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/cad/using-solidworks/Using-SW-5.png)
 
 ## Creating Custom Parts
 
