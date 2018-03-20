@@ -27,7 +27,7 @@ Here are the mates you can use when assembling parts:
 * Mechanical Mates
    * Gear: mates gears and allows them to move together as if they were in real life
 
-` ` ` ` ` ` ` ` ` ` ` ` ![SolidWorks: Gears](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/cad/using-solidworks/Using-SW-5.png)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ![SolidWorks: Gears](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/cad/using-solidworks/Using-SW-5.png)
 
 ## Creating Custom Parts
 
@@ -83,4 +83,3 @@ This is the function that allows you to make custom new parts. If there is a par
    * F9 hides the side panels
    * F10 hides everything but the model
    * F11 enlarges screen
-
