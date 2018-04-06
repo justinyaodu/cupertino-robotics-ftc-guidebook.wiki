@@ -20,6 +20,6 @@
 * [[Training|Training]]
 
 [[Activities|Activities]]
-* [[Hardware|Hardware]]
+* [[Hardware|Hardwares]]
 * [[Software|Software]]
 * [[CAD|CAD]]
