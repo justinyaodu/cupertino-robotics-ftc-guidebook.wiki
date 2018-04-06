@@ -17,3 +17,6 @@ _Robot hardware design and construction._
 * [[Basic Hardware Skills|Basic Hardware Skills]]
 * [[Advanced Hardware Skills|Advanced Hardware Skills]]
 * [[Hardware Techniques|Hardware Techniques]]
+
+##
+* [[Activities|Hardware Activities]]
