@@ -22,4 +22,4 @@
 [[Activities|Activities]]
 * [[Hardware|Hardware Activities]]
 * [[Software|Software Activities]]
-* [[CAD and Design|CAD Activities]]
+* [[CAD|CAD Activities]]
