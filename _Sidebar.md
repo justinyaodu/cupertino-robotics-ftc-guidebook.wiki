@@ -18,3 +18,8 @@
 * [[Outreach|Outreach]]
 * [[Season Scheduling|Season Scheduling]]
 * [[Training|Training]]
+
+[[Activities|Activities]]
+* [[Hardware|Hardware]]
+* [[Software|Software]]
+* [[CAD|CAD]]
