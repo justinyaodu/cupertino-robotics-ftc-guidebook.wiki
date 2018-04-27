@@ -1,0 +1,1 @@
+To combine and manipulate parts in SolidWorks, one can use an assembly.
