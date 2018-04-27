@@ -4,8 +4,7 @@ Computer-aided design software is used to create a 3D model of the robot before 
 
 ## SolidWorks
 
-* [[SolidWorks Introduction|SolidWorks Introduction]]
-* [[Intro to SolidWorks: Purpose of SolidWorks | Intro to SolidWorks: Purpose of SolidWorks]]
+* [[SolidWorks Introduction and Purpose | Intro to SolidWorks: Purpose of SolidWorks]]
 * [[SolidWorks Installation|SolidWorks Installation]]
 * [[Using SolidWorks|Using SolidWorks]]
 
