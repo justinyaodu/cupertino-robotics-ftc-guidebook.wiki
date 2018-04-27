@@ -1,12 +1,12 @@
-To use and manipulate parts in SolidWorks, one can use an assembly. This is probably the function that will be used the most. An assembly is a project that allows you to combine already made parts into one large assembly of those parts through SolidWorks mates. When you start an assembly, you begin by adding parts into the “workspace” by clicking “Insert Components.”
+To use and manipulate parts in SolidWorks, one can use an assembly. This is probably the function that will be used the most. An assembly is a project used to combine already-made parts into one large assembly of those parts through SolidWorks mates. To start an assembly, begin by adding parts into the “workspace” by clicking “Insert Components.”
 
 ![SolidWorks: Insert components](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/cad/using-solidworks/Using-SW-1.png)
 
-From there you browse for the part you want, and hit open. That adds the part.
+From there, browse for the desired part, and hit open. That adds the part.
 
 ![SolidWorks: Insert components](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/cad/using-solidworks/Using-SW-4.png)
 
-Here are the mates you can use when assembling parts:
+Here are the mates that can be used when assembling parts:
 
 * Standard Mates
    * Coincident: makes two faces come together
