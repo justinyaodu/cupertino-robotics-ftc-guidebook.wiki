@@ -2,7 +2,17 @@ _Describes what an engineering notebook is._
 
 An engineering notebook is a document that details the building process of a team's robot as well as that team's progress throughout the season. Engineering notebooks are usually done on a computer program (although they can be handwritten as well), printed out, and compiled in a binder.
 
-The engineering notebook must start with a title page that includes the team number and name. A team photo is usually included next, followed by the Attach a summary page to the front cover of the Engineering Notebook. The summary should be one page and include a summary narrative about the team, school, or organization with bulleted highlights of the team’s season. The team summary page should also include the team number and a list of pages in the Engineering Notebook that the team would most like the Judges to consider.
+The engineering notebook must start with a title page that includes the team number and name. A team photo is usually included next, followed by the team summary. The summary should meet the following requirements:
+
+   * One page long
+   * Includes team number and name
+   * Includes season highlights as bullet points
+   * Mentions what pages of the notebook the judges should check if their time is limited
+   * Includes details about the team and school
+
+The table of contents would be inclu
+
+Attach a summary page to the front cover of the Engineering Notebook. The summary should be one page and include a summary narrative about the team, school, or organization with bulleted highlights of the team’s season. The team summary page should also include the team number and a list of pages in the Engineering Notebook that the team would most like the Judges to consider.
 
 The Engineering Notebook must be divided into
 multiple sections, including:
