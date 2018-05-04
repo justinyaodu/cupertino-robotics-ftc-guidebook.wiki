@@ -10,7 +10,9 @@ The engineering notebook must start with a title page that includes the team num
    * Mentions what pages of the notebook the judges should check if their time is limited
    * Includes details about the team and school
 
-The table of contents would be included next, with an outline of what the rest of the notebook contains.
+The table of contents would be included next, with an outline of what the rest of the notebook contains. Here is an example of a table of contents:
+
+![Engineering Notebook: 7610 TOC](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/engineering-notebook/engineering-NB-1.png)
 
 Attach a summary page to the front cover of the Engineering Notebook. The summary should be one page and include a summary narrative about the team, school, or organization with bulleted highlights of the team’s season. The team summary page should also include the team number and a list of pages in the Engineering Notebook that the team would most like the Judges to consider.
 
