@@ -113,3 +113,7 @@ _A variety of aluminum channels._
 ![Aluminum channels](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/hardware/materials/aluminum/aluminum_channels.jpg)
 
 _A variety of aluminum channels._
+
+##Using HTML
+
+To center text or use special characters, use HTML. HTML can be inserted directly into the Markdown text. For example,
