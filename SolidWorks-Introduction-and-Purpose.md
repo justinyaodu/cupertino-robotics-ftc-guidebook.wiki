@@ -4,8 +4,6 @@ For our terms and purposes, we will be using Solidworks Academic temporary licen
 
 The exact measurements helps order parts into the correct places,  and makes building the robot and reviewing the design a lot more convenient and easy; it’s a 3D plan.
 
-<p align="center"> Text goes here. </p>
-
 The CAD team must be careful with this aspect; don’t screw it up or your team might end up with no space to mount a vital mechanism.
 
 
