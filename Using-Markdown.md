@@ -114,6 +114,14 @@ _A variety of aluminum channels._
 
 _A variety of aluminum channels._
 
-##Using HTML
+## Using HTML
 
-To center text or use special characters, use HTML. HTML can be inserted directly into the Markdown text. For example,
+To center text or use special characters, use HTML. HTML can be inserted directly into the Markdown text.
+
+```
+This is HTML&mdash;it can be directly inserted into Markdown text.
+<p align="center"> Text goes here. </p>
+```
+
+This is HTML&mdash;it can be directly inserted into Markdown text.
+<p align="center"> Text goes here. </p>
