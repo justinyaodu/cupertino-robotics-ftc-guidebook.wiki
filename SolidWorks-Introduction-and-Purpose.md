@@ -2,7 +2,6 @@ SolidWorks is a solid modeling computer-aided design and computer-aided engineer
 
 For our terms and purposes, we will be using Solidworks Academic temporary licences to model and plan out every aspect of our robot prior to constructing it. The academic license restricts motion analysis. 
 
-
 The exact measurements helps order parts into the correct places,  and makes building the robot and reviewing the design a lot more convenient and easy; it’s a 3D plan.
 
 
