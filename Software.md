@@ -17,6 +17,7 @@ _FTC-specific software topics. Does not cover Java basics._
 * [[FTC SDK Documentation|FTC SDK Documentation]]
 
 ### Basic Software Skills
+* [[Working with Phones|Working with Phones]]
 * [[Initializing Hardware|Initializing Hardware]]
 * [[Motor and Servo Control|Motor and Servo Control]]
 * [[Sensor Control|Sensor Control]]
