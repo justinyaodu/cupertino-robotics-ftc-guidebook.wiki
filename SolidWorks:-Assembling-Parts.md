@@ -26,4 +26,6 @@ Here are the mates that can be used when assembling parts:
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ![SolidWorks: Gears](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/cad/using-solidworks/Using-SW-5.png)
 
+##
+
 More detailed information can be found [[here|http://help.solidworks.com/2018/english/SolidWorks/sldworks/HelpViewerDS.aspx?version=2018&prod=SolidWorks&lang=english&path=sldworks%2fc_Assemblies_first_map_topic.htm&id=f2b9abe1c9944cf7ac4360a7128cf6de]]. There are also detailed videos [[here|http://www.solidworks.com/sw/resources/getting-started-3d-assemblies.htm]].
