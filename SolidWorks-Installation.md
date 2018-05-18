@@ -1,4 +1,4 @@
-# Computer Requirements for SolidWorks 
+## Computer Requirements for SolidWorks 
 
 To run SolidWorks, you need a Microsoft Windows operating system. If you have a Mac that can run Boot Camp, that should also work.
 
