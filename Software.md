@@ -19,7 +19,8 @@ _FTC-specific software topics. Does not cover Java basics._
 ### Basic Software Skills
 * [[Working with Phones|Working with Phones]]
 * [[Initializing Hardware|Initializing Hardware]]
-* [[Motor and Servo Control|Motor and Servo Control]]
+* [[Motor Control|Motor Control]]
+* [[Servo Control|Servo Control]]
 * [[Sensor Control|Sensor Control]]
 * [[Telemetry|Telemetry]]
 * [[Deploying and Testing|Deploying and Testing]]
