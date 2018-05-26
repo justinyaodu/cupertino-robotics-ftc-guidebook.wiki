@@ -5,7 +5,7 @@ Motors are used on a robot when an axle needs to be turned with power and less p
 In Tele-Op they are most commonly used to drive the robot around. They are also used in pulley systems. 
 ## Types Of Motor
 In our robotics program, there are three types of motors: AndyMark motor, REV Robotics Core Hex Motors, and REV Robotics HD Hex Motors.
-## Code
+## Coding the motor to move.
 The code for moving a motor in teleOp is very simple.
 1. To begin, import the motor class at the start of the code.
 2. Then declare the motor attribute in the class.
