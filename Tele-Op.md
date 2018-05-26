@@ -1,9 +1,19 @@
-# What is a motor
-Motors are used on a robot when an axle needs to be turned with power and less precision.
+# Controlling Motors in Tele-Op
+## What are Motors?
+Motors are used on a robot when an axle needs to be turned with power and less precision. 
+## Uses in Tele-Op
+In Tele-Op they are most commonly used to drive the robot around. They are also used in pulley systems. 
 ## Types Of Motor
-In our robotics program there are three types of motors: 
+In our robotics program, there are three types of motors: AndyMark motor, REV Robotics Core Hex Motors, and REV Robotics HD Hex Motors.
+## Code
+The code for moving a motor in teleOp is very simple.
+1. To begin, import the motor class at the start of the code.
+2. Then declare the motor attribute in the class.
+3. Next, tell the expansion hub to find the motor in the initialization method.
+4. Finally, tell the motor to move.
+## Functions Used
+1. `import com.qualcomm.robotcore.hardware.DcMotor;`
+2. `motorName = hardwareMap.dcMotor.get("motor");``//One can replace motor as long as it matches with the name on the phone.`
+3. `motorName.setPower(1); // motorName must be the same as the declared motor name`
+ 
 
-*[[AndyMark motor|https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/images/software/Motors/AndyMarkMotor.jpg]]
-
-
-, REV Robotics Core Hex Motors, and REV Robotics HD Hex Motors
