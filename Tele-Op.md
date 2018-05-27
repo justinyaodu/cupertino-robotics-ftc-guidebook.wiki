@@ -15,5 +15,6 @@ The code for moving a motor in teleOp is very simple.
 1. `import com.qualcomm.robotcore.hardware.DcMotor;`
 2. `motorName = hardwareMap.dcMotor.get("motor");``//One can replace motor as long as it matches with the name on the phone.`
 3. `motorName.setPower(1); // motorName must be the same as the declared motor name`
+4. `motor.reverse; // reverse's the direction of one of the motors`
  
 
