@@ -16,5 +16,7 @@ The code for moving a motor in teleOp is very simple.
 2. `motorName = hardwareMap.dcMotor.get("motor");``//One can replace motor as long as it matches with the name on the phone. This Function finds the motor in the initialization method.`
 3. `motorName.setPower(1); // motorName must be the same as the declared motor name, This moves the motor.`
 4. `motor.setDirection(DcMotorSimple.Direction.REVERSE);// reverse's the direction of one of the motors`
+# Quiz
+[Quiz for Motors in Tele-Op](https://goo.gl/forms/CDHuX9Orpa5aJhFp1)
  
 
