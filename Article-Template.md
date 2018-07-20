@@ -9,8 +9,8 @@ Paragraphs of text: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Don
 
 * Bullet points
 * More bullet points
-   * To add links, use the format `[[Link title|URL]]`. [[Like this.|https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/wiki/Article-Template/]]
-   * To add images, use the format `![Image name](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/<path>)`. Replace <path> with the address of the file in the GitHub
+   * To add links, use the format `[[Link title|URL]]`. [[Like this.|https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/wiki/Article-Template/]] If linking to another article, write `[[text|<article-name>]]`. Replace `<article-name>` with what you find at the end of the article's URL. For this page, that would be `Article-Template`, [[which results in this link|Article-Template]].
+   * To add images, use the format `![Image name](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/<path>)`. Replace `<path>` with the address of the file. For example: `cad/using-solidworks/Using-SW-1.png`.
       * Here's an example:
 
 ![SolidWorks: Insert components](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/cad/using-solidworks/Using-SW-1.png)
