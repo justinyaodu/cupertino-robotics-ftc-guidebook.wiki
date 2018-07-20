@@ -4,8 +4,7 @@ _A description of what can be found on the page._
 
 ## Header
 
-Paragraphs of text: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec ex velit, tristique sed velit id, dignissim semper erat. Vestibulum pharetra lacus sed nunc interdum, ut hendrerit dolor efficitur. Duis a porttitor enim.
-
+Type plain text.
 
 * Bullet points
 * More bullet points
