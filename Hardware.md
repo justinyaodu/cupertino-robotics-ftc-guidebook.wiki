@@ -1,6 +1,6 @@
 _Robot hardware design and construction._
 
-Hardware involves using tools (like Allen wrenches) and mechanical parts (like) to put together a robot.
+Hardware involves using tools to attach parts together, forming a robot.
 
 ## Understanding the Robot
 * [[Hardware Introduction|Hardware Introduction]]
