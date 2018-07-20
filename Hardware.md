@@ -1,6 +1,6 @@
 _Robot hardware design and construction._
 
-Hardware involves using tools to attach parts together, forming a robot.
+Hardware involves the building and assembly of the physical robot by using tools to attach various parts together.
 
 ## Understanding the Robot
 * [[Hardware Introduction|Hardware Introduction]]
