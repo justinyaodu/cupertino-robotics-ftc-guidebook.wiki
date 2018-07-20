@@ -9,8 +9,8 @@ Paragraphs of text: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Don
 
 * Bullet points
 * More bullet points
-   * [[A link|https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/wiki/Article-Template/]]
-   * To add images, use the format `![Image name](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/<path>)`
+   * To add links, use the format `[[Link title|URL]]`. [[Like this.|https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/wiki/Article-Template/]]
+   * To add images, use the format `![Image name](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/<path>)`. Replace <path> with the address of the file in the GitHub
       * Here's an example:
 
 ![SolidWorks: Insert components](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/cad/using-solidworks/Using-SW-1.png)
@@ -26,7 +26,7 @@ Because Markdown does not support images within bullet points, you will have to 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 ![SolidWorks: Insert components](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/cad/using-solidworks/Using-SW-1.png)
 
-<p>You can also use HTML with markdown. Just insert it into the document directly.</p>
+<p align="right">You can also use HTML with markdown. Just insert it into the document directly.</p>
 
 # Markdown View
 
