@@ -1,4 +1,4 @@
-_Organizing and performing community outreach._
+_Resources related to organizing and performing community outreach._
 
 * [[Outreach Introduction|Outreach Introduction]]
 * [[Organizing Outreach|Organizing Outreach]]
