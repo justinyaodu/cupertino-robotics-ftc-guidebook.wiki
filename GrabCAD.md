@@ -4,7 +4,7 @@ _A guide to using GrabCAD to collaborate within a team,_
 
 GrabCAD is an application that is used to share and update your team’s SolidWorks files along with a collection of REV Robotics parts and the current year’s playing field.
 
-GrabCAD Workbench can be accessed via the browser (at [[grabcad.com/workbench|https://grabcad.com/workbench]]), or via a desktop app for Windows (which can be downloaded at [[grabcad.com/downloadworkbench|https://grabcad.com/downloadworkbench]]).
+GrabCAD Workbench can be accessed via the browser (at [[grabcad.com/workbench|https://grabcad.com/workbench]]), or with a desktop app for Windows (which can be downloaded at [[grabcad.com/downloadworkbench|https://grabcad.com/downloadworkbench]]).
 
 ## Sign up for GrabCAD
 
