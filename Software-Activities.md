@@ -1,4 +1,4 @@
-_Contains links to activities and quizzes related to software._
+_Links to activities and quizzes related to software._
 
 ## Activities
 
