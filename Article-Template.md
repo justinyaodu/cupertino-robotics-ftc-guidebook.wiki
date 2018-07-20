@@ -13,8 +13,20 @@ Paragraphs of text: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Don
    * To add images, use the format `![Image name](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/<path>)`
       * Here's an example:
 
+![SolidWorks: Insert components](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/cad/using-solidworks/Using-SW-1.png)
+
+Because Markdown does not support images within bullet points, you will have to use `&nbsp;` to add spaces before an image in order to move it to the level of the bullet point.
+
+* For the first level, use about 7 `&nbsp;`.
+
+   * For the second level, use 14 `&nbsp;`.
+
+      * For the third level, use 22 `&nbsp;`:
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 ![SolidWorks: Insert components](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/cad/using-solidworks/Using-SW-1.png)
+
+<p>You can also use HTML with markdown. Just insert it into the document directly.</p>
 
 # Markdown View
 
