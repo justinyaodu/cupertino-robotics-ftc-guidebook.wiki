@@ -12,8 +12,8 @@ Additionally, having an organized CAD model helps for judges’ presentations in
 
 Here are some amazing examples of work done with SW : 
 
-ADD IMAGES
+> ADD IMAGES
 
 The possibilities are endless if you have the skill, patience, and willingness to learn. Don’t be intimidated by these examples; these are more complicated professional builds, so what you will be doing for CHS FTC will look more like this (courtesy of 4950): 
 
-ADD IMAGES
+> ADD IMAGES
