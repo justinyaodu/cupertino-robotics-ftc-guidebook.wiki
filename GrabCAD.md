@@ -6,7 +6,15 @@ GrabCAD is an application that is used to share and update your team’s SolidWo
 
 GrabCAD Workbench can be accessed via the browser (at [[grabcad.com/workbench|https://grabcad.com/workbench]]), or with a desktop app for Windows (which can be downloaded at [[grabcad.com/downloadworkbench|https://grabcad.com/downloadworkbench]]).
 
-## Sign up for GrabCAD
+## Getting Started
+
+### As a first-year
+
+To get started, visit [[grabcad.com/workbench|https://grabcad.com/workbench]] and click "Sign up for free" at the top right corner. You can enter CHS FTC 0000 as your "Company" (replace 0000 with your team number). Under "Company Size," select "Not a company." Your "Job Level" can be "Other," and your "Industry Vertical" can be set to "Students." Make sure to verify your email address.
+
+> I'm not sure about the company part. Other options are "Student" and "Not employed".
+
+Your second-years will then invite you to view the team project.
 
 ### As a second-year
 
@@ -14,24 +22,12 @@ If you are setting up GrabCAD Workbench for your team, follow these instructions
 
 To get started, visit [[grabcad.com/workbench|https://grabcad.com/workbench]] and click "Sign up for free" at the top right corner. You can enter CHS FTC 0000 as your "Company" (replace 0000 with your team number). Under "Company Size," select "Not a company." Your "Job Level" can be "Other," and your "Industry Vertical" can be set to "Students."
 
-Once you've created an account and verified your email, open the app and login (or, go to your team's Workbench homepage, [[workbench.grabcad.com/workbench/myprojects|https://workbench.grabcad.com/workbench/myprojects]]&mdash;this is not recommended as the desktop app makes syncing files easier). From here, you need to sync the [[CHS-FTC-CAD folder|Using GitHub for CAD]].
+Once you've created an account and verified your email, go to your team's Workbench homepage, [[workbench.grabcad.com/workbench/myprojects|https://workbench.grabcad.com/workbench/myprojects]]. 
 
-[[Step-by-step workbench demo|https://help.grabcad.com/article/83-demo?locale=en]]
+Now, you need to sync the [[CHS-FTC-CAD folder|Using GitHub for CAD]] to your GrabCAD project. Instructions for that can be found [[here|https://help.grabcad.com/article/83-demo?locale=en]]. (The desktop app is recommended for this.)
 
-ELABORATE
+You can then add your team members by clicking "Users" on the homepage in your browser and then selecting "Add new users" (the green button). Enter the email addresses your team members used to create their accounts to send invitations.
 
-ADD IMAGES
+If you're having trouble with any of these steps, message the current CAD coordinator over Slack; they will be happy to help.
 
-## Setting up your team's GrabCAD
-
-REORGANIZE
-
-FIRST-YEAR DETAILS
-
-The following instructions are for
-Sync your team’s file to the CHS-FTC-CAD file with GC Workbench, so now you can access all of Rev’s Parts and add your own custom parts to your Team’s files. Everyone added to the GC Project will be able to access and download the files, so they can edit and view and the robot’s CAD.
-
-If you have no idea how to sync it, check out this link: http://help.grabcad.com/article/83-demo?locale=en .
-If you still have no idea, message the current CAD coordinator over Slack; he/she will be happy to help
-
-More information and tutorials can be found [[here|https://help.grabcad.com/category/138-getting-started]].
+## Using GrabCAD
