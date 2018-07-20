@@ -26,13 +26,15 @@ To get started, visit [[grabcad.com/workbench|https://grabcad.com/workbench]] an
 
 > I'm also not sure about the company part for second-year admin accounts.
 
-Once you've created an account and verified your email, go to your team's Workbench homepage, [[workbench.grabcad.com/workbench/myprojects|https://workbench.grabcad.com/workbench/myprojects]]. 
+Once you've created an account and verified your email, go to your team's Workbench homepage, [[workbench.grabcad.com/workbench/myprojects|https://workbench.grabcad.com/workbench/myprojects]] to create new projects and add users. 
 
 Now, you need to sync the [[CHS-FTC-CAD folder|Using GitHub for CAD]] to your GrabCAD project. Instructions for that can be found [[here|https://help.grabcad.com/article/83-demo?locale=en]]. (The desktop app is recommended for this.)
 
-> More details about what can be done on the website and what has to be done on the desktop
+> More details about what can be done on the website and what has to be done on the desktop. Can an admin add users on the desktop app as well? Can files be somehow synced with the website?
 
 You can then add your team members by clicking "Users" on the homepage in your browser and then selecting "Add new users" (the green button). Enter the email addresses your team members used to create their accounts to send invitations.
+
+> Add how to do this, if possible, with the app
 
 ![Adding users to GrabCAD](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/cad/collaboration/grabcad-addusers.png)
 
