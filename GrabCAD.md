@@ -26,7 +26,7 @@ To get started, visit [[grabcad.com/workbench|https://grabcad.com/workbench]] an
 
 > I'm also not sure about the company part for second-year admin accounts.
 
-Once you've created an account and verified your email, go to your team's Workbench homepage, [[workbench.grabcad.com/workbench/myprojects|https://workbench.grabcad.com/workbench/myprojects]] to create new projects and add users. 
+Once you've created an account and verified your email, go to your team's Workbench homepage, [[workbench.grabcad.com/workbench/myprojects|https://workbench.grabcad.com/workbench/myprojects]], to create new projects and add users. 
 
 Now, you need to sync the [[CHS-FTC-CAD folder|Using GitHub for CAD]] to your GrabCAD project. Instructions for that can be found [[here|https://help.grabcad.com/article/83-demo?locale=en]]. (The desktop app is recommended for this.)
 
