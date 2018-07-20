@@ -1,4 +1,4 @@
-_Robot hardware design and construction._
+_Robot hardware design and construction resources._
 
 Hardware involves the building and assembly of the physical robot by using tools to attach various parts together.
 
