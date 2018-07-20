@@ -8,4 +8,4 @@ Click on the green button and download the CAD parts as a .zip file:
 
 ![GitHub CAD repository](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/cad/collaboration/github-CAD-folder.png)
 
-If needed, unzip or extract the files. You can follow these steps to [[add parts in SolidWorks|Assembling Parts]] and use them in assemblies.
+If needed, unzip or extract the files. You can follow these steps to [[add parts in SolidWorks|SolidWorks: Assembling-Parts]] and use them in assemblies.
