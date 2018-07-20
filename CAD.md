@@ -1,4 +1,4 @@
-_Using CAD effectively for hardware design._
+_A guide to using CAD effectively for hardware design._
 
 Computer-aided design software is used to create a 3D model of the robot before building it.
 
