@@ -34,6 +34,8 @@ Now, you need to sync the [[CHS-FTC-CAD folder|Using GitHub for CAD]] to your Gr
 
 You can then add your team members by clicking "Users" on the homepage in your browser and then selecting "Add new users" (the green button). Enter the email addresses your team members used to create their accounts to send invitations.
 
+> Does one second year on each team create an account? Or is there one account and several "projects" for each team?
+
 > Add how to do this, if possible, with the app. Include images
 
 ![Adding users to GrabCAD](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/cad/collaboration/grabcad-addusers.png)
