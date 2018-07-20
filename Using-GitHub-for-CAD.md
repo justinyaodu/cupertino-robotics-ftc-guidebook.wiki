@@ -1,5 +1,5 @@
 _A guide to using GitHub to find CAD files._
 
-[[GitHub|GitHub]] is a web-based hosting service for version control using Git. It’ll be the main way for us to share and obtain files. 
+[[GitHub|GitHub]] is a web-based hosting service for version control using Git. It’ll be the main way for us to share and obtain files.
 
-Go to their site and create an account (detailed instructions are available [[here|GitHub]]), or sign in if you already have one. From your dashboard,
+Go to their site, [[github.com|https://github.com]] (the same one this wiki is hosted on) and create an account (detailed instructions are available [[here|GitHub]]), or sign in if you already have one. Once you're signed in, go to [[https://github.com/justinyaodu/CHS-FTC-CAD|https://github.com/justinyaodu/CHS-FTC-CAD]] to find a repository of folders with relevant CAD files.
