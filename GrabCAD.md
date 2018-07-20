@@ -6,6 +6,8 @@ GrabCAD is an application that is used to share and update your team’s SolidWo
 
 GrabCAD Workbench can be accessed via the browser (at [[grabcad.com/workbench|https://grabcad.com/workbench]]), or with a desktop app for Windows (which can be downloaded at [[grabcad.com/downloadworkbench|https://grabcad.com/downloadworkbench]]).
 
+> Unsure about limitations of website
+
 ## Getting Started
 
 ### As a first-year
@@ -31,6 +33,8 @@ Now, you need to sync the [[CHS-FTC-CAD folder|Using GitHub for CAD]] to your Gr
 > More details about what can be done on the website and what has to be done on the desktop
 
 You can then add your team members by clicking "Users" on the homepage in your browser and then selecting "Add new users" (the green button). Enter the email addresses your team members used to create their accounts to send invitations.
+
+![Adding users to GrabCAD](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/cad/collaboration/grabcad-addusers.png)
 
 If you're having trouble with any of these steps, message the current CAD coordinator over Slack; they will be happy to help.
 
