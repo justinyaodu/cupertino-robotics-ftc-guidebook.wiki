@@ -9,7 +9,8 @@ Paragraphs of text: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Don
 
 * Bullet points
 * More bullet points
-   * [[https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/wiki/Article-Template/|A link]]
+   * [[A link|https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/wiki/Article-Template/]]
+   *
 
 # Markdown View
 
