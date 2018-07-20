@@ -8,7 +8,7 @@ Android Studio is the IDE used by FTC members involved in software.
 
 These are the system requirements for Android Studio:
 
-ADD IMAGE
+> ADD IMAGE
 
 Go to https://developer.android.com/studio and click the Download button. Open the file (.exe on Windows, .dmg on a Mac) and follow the instructions onscreen to complete the installation.
 
@@ -18,7 +18,7 @@ _Android Studio users must disable Instant Run_ in order to prevent severe probl
 
 To disable Instant Run, first select "Configure" at the bottom right of the welcome screen of Android Studio. Click "Settings," then navigate to "Build, Execution, Deployment" > "Instant Run." Uncheck "Enable Instant Run" and click "OK."
 
-ADD IMAGES
+> ADD IMAGES
 
 ##
 
