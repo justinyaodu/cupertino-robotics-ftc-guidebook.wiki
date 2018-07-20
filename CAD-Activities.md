@@ -1,4 +1,4 @@
-_Contains links to activities and quizzes related to CAD._
+_Links to activities and quizzes related to CAD._
 
 ## Activities
 
