@@ -1,3 +1,5 @@
+**This page is currently in progress.**
+
 _A basic plan for the build season._
 
 ## 10-Week Plan
