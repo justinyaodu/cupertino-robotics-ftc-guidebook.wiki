@@ -18,7 +18,15 @@ Once you've created an account and verified your email, open the app and login (
 
 [[Step-by-step workbench demo|https://help.grabcad.com/article/83-demo?locale=en]]
 
+ELABORATE
+
+ADD IMAGES
+
 ## Setting up your team's GrabCAD
+
+REORGANIZE
+
+FIRST-YEAR DETAILS
 
 The following instructions are for
 Sync your team’s file to the CHS-FTC-CAD file with GC Workbench, so now you can access all of Rev’s Parts and add your own custom parts to your Team’s files. Everyone added to the GC Project will be able to access and download the files, so they can edit and view and the robot’s CAD.
