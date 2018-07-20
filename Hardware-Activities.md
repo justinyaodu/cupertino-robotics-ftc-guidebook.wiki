@@ -1,4 +1,4 @@
-_Contains links to activities and quizzes related to hardware._
+_Links to activities and quizzes related to hardware._
 
 ## Activities
 
