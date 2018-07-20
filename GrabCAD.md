@@ -1,3 +1,5 @@
+**This page is currently in progress.**
+
 _A guide to using GrabCAD to collaborate within a team,_
 
 GrabCAD is an application that is used to share and update your team’s SolidWorks files along with a collection of REV Robotics parts and the current year’s playing field.
@@ -12,7 +14,9 @@ If you are setting up GrabCAD Workbench for your team, follow these instructions
 
 To get started, visit [[grabcad.com/workbench|https://grabcad.com/workbench]] and click "Sign up for free" at the top right corner. You can enter CHS FTC 0000 as your "Company" (replace 0000 with your team number). Under "Company Size," select "Not a company." Your "Job Level" can be "Other," and your "Industry Vertical" can be set to "Students."
 
-Once you've created an account and verified your email, open the app and login (or, go to your team's Workbench homepage, [[workbench.grabcad.com/workbench/myprojects|https://workbench.grabcad.com/workbench/myprojects]]&mdash;this is not recommended as the desktop app makes syncing files easier). From here, you need to sync the [[CHS-FTC-CAD folder|Using GitHub
+Once you've created an account and verified your email, open the app and login (or, go to your team's Workbench homepage, [[workbench.grabcad.com/workbench/myprojects|https://workbench.grabcad.com/workbench/myprojects]]&mdash;this is not recommended as the desktop app makes syncing files easier). From here, you need to sync the [[CHS-FTC-CAD folder|Using GitHub for CAD]].
+
+[[Step-by-step workbench demo|https://help.grabcad.com/article/83-demo?locale=en]]
 
 ## Setting up your team's GrabCAD
 
