@@ -41,3 +41,7 @@ If you're having trouble with any of these steps, message the current CAD coordi
 ## Using GrabCAD
 
 > Add details about using GrabCAD
+
+##
+
+More information and tutorials can be found [[here|https://help.grabcad.com/category/138-getting-started]].
