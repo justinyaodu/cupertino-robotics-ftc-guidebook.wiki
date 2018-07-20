@@ -1,8 +1,6 @@
 _A basic plan for the build season._
 
-## Before Kickoff
-
-## Building the Robot
+## 10-Week Plan
 
 The following chart outlines the general plan for the first 10 weeks of building the robot.
 
