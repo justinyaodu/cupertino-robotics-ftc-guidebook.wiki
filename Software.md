@@ -1,5 +1,7 @@
 _FTC-specific software topics. Does not cover Java basics._
 
+Software refers to the programs and code that help the robot move by itself (autonomously) or with the help of a handheld controller (in tele-op).
+
 ## Preparing for Software Development
 * [[Software Introduction|Software Introduction]]
 * [[GitHub|GitHub]]
