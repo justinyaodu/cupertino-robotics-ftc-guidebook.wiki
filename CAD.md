@@ -11,7 +11,6 @@ Computer-aided design software is used to create a 3D model of the robot before 
 ## Collaboration
 
 * [[Using GitHub for CAD|Using GitHub for CAD]]
-* [[GrabCAD|GrabCAD]]
 
 ##
 
