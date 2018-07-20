@@ -10,7 +10,11 @@ Paragraphs of text: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Don
 * Bullet points
 * More bullet points
    * [[A link|https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/wiki/Article-Template/]]
-   *
+   * To add images, use the format `![Image name](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/<path>)`
+      * Here's an example:
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+![SolidWorks: Insert components](https://github.com/justinyaodu/cupertino-robotics-ftc-guidebook/blob/master/images/cad/using-solidworks/Using-SW-1.png)
 
 # Markdown View
 
